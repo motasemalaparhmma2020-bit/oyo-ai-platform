@@ -1,0 +1,8 @@
+{
+  "name": "OYO AI — منصة التصميم والطباعة الذكية",
+  "description": "منصة OYO AI الذكية للتصميم والطباعة والتغليف حسب الطلب بتجربة تسوق شبيهة بشي إن، معاينة ثلاثية الأبعاد، ومساعد ذكي متكامل في اليمن والخليج.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
